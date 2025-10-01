@@ -47,13 +47,14 @@ ________________________________________
 
 ## 3. 📊 Empirical Only, Baby
 
-I only supervise empirical theses. That means numbers, data, analysis — the fun stuff. You must be proficient in at least one of the following:
+I only supervise empirical theses. That means numbers, data, analysis — the fun stuff. You must know at least one of the following:
 
 * R
 * Python
-* Stata
+* <a href="https://jasp-stats.org/">JASP</a>
 * SPSS
 * Excel (actual Excel, not “I once made a table in Excel”)
+* Stata
 
 ________________________________________
 
@@ -64,7 +65,7 @@ ________________________________________
 
 ## 5. 🎓 Graduation Is Your Job
 
-All the information about graduation procedures is clearly available here:
+The information about graduation procedures is available here:
 👉 <a href="https://mibe.cdl.unipv.it/en/graduating-0">MIBE website</a> and here:👉 <a href="https://economiaemanagement.dip.unipv.it/en/education/graduation/master-degree-graduation-guidelines">Department's website</a>
 
 I am highly allergic to bureaucracy. Please do not ask me about deadlines, forms, or steps that are literally written down. Your graduation is your responsibility — I will do the best to make sure your thesis is great.
